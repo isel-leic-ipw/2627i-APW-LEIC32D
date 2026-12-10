@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>Shopping Lists</title>
+    </head>
+
+    <body>
+        <!-- Header -->
+        <a href="/"> Home </a>
+        <a href="/lists"> Lists </a>
+        {{#if name}}
+                <form method="post" action="/logout">
+                    <input type="submit" value="Logout">
+                    Username : {{name}}
+                </form>
+        {{else}}
+            <a href="/login"> Login </a>
+        {{/if}}
+
+        <h1> Shopping Lists Home</h1>
+
+        <!-- Footer -->
+        <p>ISEL 2026</p>
+    </body>
+
+</html>
